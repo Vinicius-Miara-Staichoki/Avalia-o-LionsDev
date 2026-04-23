@@ -6,6 +6,6 @@ for (i = 0; i < nums.length; i++) {
     soma += nums[i];
 }
 
-media = soma/nums.length;
+media = soma / nums.length;
 
-console.log("A média dos valores é : ",media);
+console.log("A média dos valores é : ", media);
