@@ -1,5 +1,5 @@
-let nums = [22, 3, 41, 2, 94, 3]
-let maiorNumero = 0;
+let nums = [1,3,7,5,20,41,57,0]
+let maiorNumero = nums[0];
 
 for (i = 0; i < nums.length; i++) {
     if (maiorNumero < nums[i]) {
